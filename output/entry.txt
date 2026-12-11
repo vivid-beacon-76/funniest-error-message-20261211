@@ -1,1 +1,0 @@
-ERROR AUTH_401: Password expired again — your new password must differ from your last 12 passwords, your dog's name, and your birthday.
